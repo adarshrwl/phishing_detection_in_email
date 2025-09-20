@@ -1,0 +1,19 @@
+From: noreply@secure-bank-alert.com
+To: user@example.com
+Subject: URGENT: Account Suspension Notice - Verify Now!
+Date: Sat, 20 Sep 2025 19:42:00 +0545
+Content-Type: text/html; charset=utf-8
+X-MS-Exchange-CrossTenant-Id: XFCjGeORft8x7Ol
+
+<html>
+<head><title>Account Verification Required</title></head>
+<body>
+<h1>Urgent Action Required!</h1>
+<p>Dear Valued Customer,</p>
+<p>Your account has been flagged for suspicious activity and will be <strong>suspended</strong> within 24 hours unless you take immediate action.</p>
+<p><strong>Click here to verify your account now:</strong> <a href="http://secure-bank-verify.online">Verify Account</a></p>
+<p>Congratulations! You've also been selected as a <strong>winner</strong> in our exclusive lottery! <a href="http://claim-prize-now.online">Click here</a> to claim your prize!</p>
+<p>This is a time-sensitive matter. Failure to verify your account will result in permanent suspension.</p>
+<p>Best regards,<br>Account Security Team</p>
+</body>
+</html>

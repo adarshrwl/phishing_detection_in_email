@@ -1,0 +1,11 @@
+```csv
+segment_start                , segment_end, phrase            , segment_type, is_html
+<body                        , </body>    , click here        , multiple    , true
+<body                        , </body>    , urgent action     , multiple    , true
+<body                        , </body>    , verify account    , multiple    , true
+<body                        , </body>    , suspended         , multiple    , true
+<body                        , </body>    , winner            , multiple    , true
+from:                        , \n         , noreply@suspicious, single      , false
+x-ms-exchange-crosstenant-id:, \n         , XFCjGeORft8x7Ol   , single      , false
+subject:                     , \n         , lottery           , single      , false
+```

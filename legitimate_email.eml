@@ -1,0 +1,18 @@
+From: support@realbank.com
+To: customer@email.com
+Subject: Monthly Statement Available
+Date: Mon, 15 Jan 2024 10:30:00 +0000
+Content-Type: text/html; charset=utf-8
+
+<html>
+<head><title>Monthly Statement</title></head>
+<body>
+<h1>Your Monthly Statement is Ready</h1>
+<p>Dear Customer,</p>
+<p>Your monthly statement for January 2024 is now available in your online banking portal.</p>
+<p>You can access it by logging into your account through our official website.</p>
+<p>If you have any questions about your statement, please contact our customer service team.</p>
+<p>Thank you for banking with us.</p>
+<p>Best regards,<br>Customer Service Team</p>
+</body>
+</html>

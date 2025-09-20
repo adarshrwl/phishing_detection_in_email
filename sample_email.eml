@@ -1,0 +1,18 @@
+From: noreply@suspicious-bank.com
+To: victim@email.com
+Subject: URGENT: Verify Your Account or Risk Suspension
+Date: Mon, 15 Jan 2024 10:30:00 +0000
+Content-Type: text/html; charset=utf-8
+
+<html>
+<head><title>Account Verification</title></head>
+<body>
+<h1>Urgent Action Required!</h1>
+<p>Dear Valued Customer,</p>
+<p>Your account has been flagged for suspicious activity and will be suspended within 24 hours unless you verify your identity immediately.</p>
+<p><strong>Click here to verify your account now:</strong> <a href="http://fake-bank-verify.com">Verify Account</a></p>
+<p>Congratulations! You are also a winner in our monthly lottery! Click here to claim your prize!</p>
+<p>This is a time-sensitive matter. Please act now to avoid account suspension.</p>
+<p>Best regards,<br>Security Team</p>
+</body>
+</html>
